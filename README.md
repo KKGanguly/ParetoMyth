@@ -19,8 +19,8 @@ All experiments were run in a **cluster** setting.
 | Setting | Value |
 |---|---|
 | Datasets | 100+ MOOT tasks (`moot/optimize/`) |
-| Repeats | 10 runs per optimizer |
-| Budgets | {6, 12, 18, 24, 50, 100, 200} |
+| Repeats | 20 runs per optimizer |
+| Budgets | {25, 50, 100, 200, 1000} |
 | Optimizers | `EZR`, `MOSMAC` (SMAC), `NSGA2`, `SPEA2`, `RandomSearch` |
 | Primary metric | Distance-to-Heaven (D2H) |
 | Frontier metrics | IGD, GD, HV |
