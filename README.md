@@ -35,6 +35,8 @@ All experiments require **Python 3.10+**. Install dependencies first:
 pip install -r requirements.txt
 ```
 
+Download the datasets from [github.com/timm/moot](https://github.com/timm/moot), for the list of datasets used, please see the paper Table 1.
+
 ---
 
 ### Step 1 — Generate and Run Experiments
